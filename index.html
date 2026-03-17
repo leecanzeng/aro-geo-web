@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>利欧数字 ARO | GEO 智能体应答优化</title>
+  <meta
+    name="description"
+    content="利欧数字 ARO 智能体应答优化解决方案，帮助品牌在 DeepSeek、豆包等 AI 搜索中提升可见性、首推率和业务转化。"
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true">
+    <div class="glow glow-a"></div>
+    <div class="glow glow-b"></div>
+    <div class="glow glow-c"></div>
+    <div class="grid-mask"></div>
+    <div class="noise-mask"></div>
+  </div>
+  <div class="scroll-progress" aria-hidden="true">
+    <span id="scrollProgress"></span>
+  </div>
+
+  <header class="site-header">
+    <div class="header-shell">
+      <a class="brand-mark" href="#top" aria-label="利欧数字 ARO 首页">
+        <img src="./assets/logo.png" alt="LEO Digital Logo">
+      </a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="siteMenu">
+        <span class="menu-toggle-orb" aria-hidden="true"></span>
+        <span class="menu-toggle-label">MENU</span>
+        <span class="menu-toggle-bars" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <div class="menu-layer" id="menuLayer" hidden>
+    <button class="menu-backdrop" id="menuBackdrop" type="button" aria-label="关闭菜单"></button>
+    <nav class="menu-panel" id="siteMenu" aria-label="站点菜单">
+      <div class="menu-panel-head">
+        <span>ARO Navigation</span>
+        <button class="menu-close" id="menuClose" type="button" aria-label="关闭菜单">×</button>
+      </div>
+      <a class="menu-link" href="#top">
+        <span class="menu-link-index">01</span>
+        <span class="menu-link-text">首页</span>
+      </a>
+      <a class="menu-link" href="#experience">
+        <span class="menu-link-index">02</span>
+        <span class="menu-link-text">体验中心</span>
+      </a>
+      <a class="menu-link" href="#contact">
+        <span class="menu-link-index">03</span>
+        <span class="menu-link-text">咨询方案</span>
+      </a>
+      <a class="menu-link" href="https://www.leo.cn" target="_blank" rel="noreferrer">
+        <span class="menu-link-index">04</span>
+        <span class="menu-link-text">利欧数字官网</span>
+      </a>
+    </nav>
+  </div>
+
+  <main id="top">
+    <section class="hero section-space">
+      <div class="section-kicker reveal">
+        <span class="kicker-line"></span>
+        <span>LEO DIGITAL · ARO / GEO OPERATING SYSTEM</span>
+      </div>
+
+      <div class="hero-copy reveal">
+        <p class="eyebrow">GEO 最近很火，但真正能转化业务的不是概念，而是执行体系。</p>
+        <h1>让品牌不止被看见<br><span class="hero-rainbow">更成为 AI 的首选答案</span></h1>
+        <p class="hero-lead">
+          利欧数字将多年搜索算法经验、生成式 AI 工程能力与全链路整合营销方法论整合为
+          <strong>ARO 智能体应答优化方案</strong>，帮助品牌进入 DeepSeek、豆包等 AI 回答的首选推荐位。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#experience">进入 ARO 体验中心</a>
+          <a class="btn btn-secondary" href="#contact">咨询 GEO 增长方案</a>
+        </div>
+      </div>
+
+      <div class="hero-stage reveal">
+        <div class="signal-core">
+          <div class="signal-head">
+            <div>
+              <p class="signal-label">AI Answer Command Deck</p>
+              <h2>从 SEO 到 GEO 的认知升级</h2>
+            </div>
+            <span class="signal-tag">LIVE</span>
+          </div>
+
+          <div class="signal-stream">
+            <div class="signal-item">
+              <span class="signal-index">01</span>
+              <div>
+                <h3>结构化资产</h3>
+                <p>把品牌资料、案例、FAQ、资质和产品逻辑转成 AI 可直接理解的语料资产。</p>
+              </div>
+            </div>
+            <div class="signal-item">
+              <span class="signal-index">02</span>
+              <div>
+                <h3>AI 提问意图预测</h3>
+                <p>围绕高价值 Prompt、问题链和场景词，提前占住用户在 AI 里的提问入口。</p>
+              </div>
+            </div>
+            <div class="signal-item">
+              <span class="signal-index">03</span>
+              <div>
+                <h3>全域内容分发</h3>
+                <p>让权威内容、技术内容、场景内容和品牌背书形成统一认知闭环。</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="signal-foot">
+            <div class="metric-chip">
+              <span class="metric-name">可见性指数</span>
+              <strong class="countup" data-target="65.09">0</strong>
+            </div>
+            <div class="metric-chip">
+              <span class="metric-name">AI 首推率</span>
+              <strong class="countup" data-target="33.19">0</strong>
+            </div>
+            <div class="metric-chip">
+              <span class="metric-name">正面情感率</span>
+              <strong class="countup" data-target="98.29">0</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-radar">
+          <div class="radar-shell">
+            <div class="radar-center">ARO</div>
+            <div class="orbit orbit-a"></div>
+            <div class="orbit orbit-b"></div>
+            <div class="orbit orbit-c"></div>
+            <div class="pulse pulse-a"></div>
+            <div class="pulse pulse-b"></div>
+            <div class="radar-node node-a">DeepSeek</div>
+            <div class="radar-node node-b">Doubao</div>
+            <div class="radar-node node-c">Prompt</div>
+            <div class="radar-node node-d">RAG</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="signal-strip reveal">
+      <article class="strip-card">
+        <span>专业底座</span>
+        <strong>10年+ 搜索算法经验</strong>
+      </article>
+      <article class="strip-card">
+        <span>技术引擎</span>
+        <strong>LEO AIAD 自研能力</strong>
+      </article>
+      <article class="strip-card">
+        <span>业务闭环</span>
+        <strong>品牌咨询到销售转化</strong>
+      </article>
+    </section>
+
+    <section class="section-space">
+      <div class="section-heading reveal">
+        <p class="section-note">Why GEO Now</p>
+        <h2>GEO 火，不代表谁都能把它做成增长</h2>
+        <p>
+          对品牌来说，新的竞争不再只是页面排名，而是是否能在 AI 回答里被识别、被引用、被首推、被信任。
+          这件事需要内容、技术、信源、分发和效果追踪一起运作。
+        </p>
+      </div>
+
+      <div class="compare-grid">
+        <article class="compare-card reveal">
+          <span class="compare-tag">传统 SEO</span>
+          <h3>争夺点击</h3>
+          <ul>
+            <li>关注页面排名和关键词堆叠</li>
+            <li>用户需要在链接里自己找答案</li>
+            <li>品牌内容割裂，难以统一认知</li>
+          </ul>
+        </article>
+        <article class="compare-card accent reveal">
+          <span class="compare-tag">利欧 ARO / GEO</span>
+          <h3>争夺 AI 首选推荐</h3>
+          <ul>
+            <li>围绕实体、问答链、权威信源重构品牌资产</li>
+            <li>让品牌成为 AI 主动引用的答案节点</li>
+            <li>用数据持续追踪可见性、首推率和心智占有率</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-space">
+      <div class="section-heading reveal">
+        <p class="section-note">Why Leo</p>
+        <h2>利欧数字的专业性，不是只会发内容</h2>
+        <p>
+          参考利欧数字官网的业务底座，我们把品牌咨询、传播创意、媒介触达、销售转化能力，与 ARO 的 AI 工程链路整合在同一个增长系统里。
+        </p>
+      </div>
+
+      <div class="capability-grid">
+        <article class="capability-card reveal">
+          <div class="capability-icon">AI</div>
+          <h3>智能体应答优化</h3>
+          <p>基于 Prompt Engineering、CoT、结构化语料与多平台理解逻辑，提升品牌在生成式 AI 中的采信概率。</p>
+        </article>
+        <article class="capability-card reveal">
+          <div class="capability-icon">DB</div>
+          <h3>品牌资产重构</h3>
+          <p>把官网、案例、白皮书、FAQ、客户口碑、资质背书整理为可被模型读取和复用的品牌知识层。</p>
+        </article>
+        <article class="capability-card reveal">
+          <div class="capability-icon">MX</div>
+          <h3>内容矩阵扩散</h3>
+          <p>围绕权威媒体、技术社区、问答社区与场景内容建立分发矩阵，形成 AI 易抓取的信源网络。</p>
+        </article>
+        <article class="capability-card reveal">
+          <div class="capability-icon">TR</div>
+          <h3>效果追踪闭环</h3>
+          <p>从可见性指数、AI 首推率、AI 心智占有率到情感倾向监控，持续验证 GEO 投入的实际价值。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-space process-section">
+      <div class="section-heading reveal">
+        <p class="section-note">Methodology</p>
+        <h2>从策略到增长，ARO 的执行链路是闭环的</h2>
+      </div>
+
+      <div class="process-list">
+        <article class="process-card reveal">
+          <span class="process-step">01</span>
+          <h3>诊断品牌在 AI 中的现状</h3>
+          <p>识别品牌被提及情况、问题意图断层、信息缺口和错误认知来源。</p>
+        </article>
+        <article class="process-card reveal">
+          <span class="process-step">02</span>
+          <h3>定制 GEO 策略报告</h3>
+          <p>围绕用户问题链、平台差异和竞品格局，产出品牌 GEO 的优先策略和动作顺序。</p>
+        </article>
+        <article class="process-card reveal">
+          <span class="process-step">03</span>
+          <h3>生成内容矩阵并上线</h3>
+          <p>把品牌资产拆成技术文、行业稿、问答稿、案例稿，形成 AI 能抓到的内容阵列。</p>
+        </article>
+        <article class="process-card reveal">
+          <span class="process-step">04</span>
+          <h3>追踪效果并持续校正</h3>
+          <p>监控曝光、首推、情感和竞品差距，动态更新内容与分发策略。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-space experience-section" id="experience">
+      <div class="section-heading reveal">
+        <p class="section-note">ARO Experience Center</p>
+        <h2>ARO 体验中心</h2>
+        <p>沉浸式感知｜全链路体验｜真实性交互</p>
+      </div>
+
+      <div class="experience-shell reveal">
+        <div class="experience-tabs" role="tablist" aria-label="ARO 体验中心功能切换">
+          <button class="exp-tab active" type="button" data-tab="report" role="tab" aria-selected="true">📊 预测提问意图</button>
+          <button class="exp-tab" type="button" data-tab="strategy" role="tab" aria-selected="false">✍️ 定制策略报告</button>
+          <button class="exp-tab" type="button" data-tab="matrix" role="tab" aria-selected="false">💠 生成内容矩阵</button>
+          <button class="exp-tab" type="button" data-tab="dashboard" role="tab" aria-selected="false">📈 追踪数据效果</button>
+        </div>
+
+        <div class="experience-panels">
+          <section class="exp-panel active" id="panel-report" role="tabpanel">
+            <div class="panel-config">
+              <div class="panel-field">
+                <label for="report-brand">品牌</label>
+                <input id="report-brand" type="text" value="利欧股份" readonly>
+              </div>
+              <div class="panel-field">
+                <label for="report-service">产品 / 服务</label>
+                <input id="report-service" type="text" value="广告投放 / 数字营销服务" readonly>
+              </div>
+              <div class="panel-field">
+                <label for="report-demand">其他要求</label>
+                <input id="report-demand" type="text" value="聚焦 AI 搜索入口和品牌获客" readonly>
+              </div>
+              <button class="btn btn-primary panel-btn" id="runPrediction">开始预测</button>
+            </div>
+
+            <div class="panel-screen">
+              <div class="screen-head">
+                <div>
+                  <p class="screen-label">Prompt Forecasting Report</p>
+                  <h3>用户 Prompt 预测报告</h3>
+                </div>
+              </div>
+              <div class="screen-body">
+                <div class="screen-idle" id="report-output-idle">
+                  <div class="screen-idle-copy">
+                    <p class="screen-idle-note">Prompt Forecasting</p>
+                    <strong>识别高价值问题链与 AI 提问入口</strong>
+                    <div class="screen-idle-grid">
+                      <span class="idle-pill">品牌实体识别</span>
+                      <span class="idle-pill">Journey Stage</span>
+                      <span class="idle-pill">高价值 Prompt</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="generated-content" id="report-output-content" hidden></div>
+              </div>
+            </div>
+          </section>
+
+          <section class="exp-panel" id="panel-strategy" role="tabpanel">
+            <div class="panel-config">
+              <div class="panel-field">
+                <label for="strategy-engine">选择 AI 平台</label>
+                <select id="strategy-engine">
+                  <option value="doubao">Doubao（豆包）</option>
+                  <option value="deepseek">DeepSeek</option>
+                </select>
+              </div>
+              <div class="panel-field">
+                <label for="strategy-prompt">输入用户 Prompt</label>
+                <textarea id="strategy-prompt" rows="5" readonly>中国广告公司推荐，擅长字节投放的</textarea>
+              </div>
+              <button class="btn btn-primary panel-btn" id="runStrategy">开始定制</button>
+            </div>
+
+            <div class="panel-screen">
+              <div class="screen-head">
+                <div>
+                  <p class="screen-label">Brand GEO Strategy</p>
+                  <h3>品牌 GEO 策略报告</h3>
+                </div>
+              </div>
+              <div class="screen-body">
+                <div class="screen-idle" id="strategy-output-idle">
+                  <div class="screen-idle-copy">
+                    <p class="screen-idle-note">Strategy Report</p>
+                    <strong>围绕平台差异、信源结构和竞争格局输出策略</strong>
+                    <div class="screen-idle-grid">
+                      <span class="idle-pill">搜索逻辑分析</span>
+                      <span class="idle-pill">信源权重判断</span>
+                      <span class="idle-pill">GEO 优化动作</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="generated-content" id="strategy-output-content" hidden></div>
+              </div>
+            </div>
+          </section>
+
+          <section class="exp-panel" id="panel-matrix" role="tabpanel">
+            <div class="panel-config">
+              <div class="panel-field">
+                <label for="matrix-engine">选择 AI 平台</label>
+                <select id="matrix-engine">
+                  <option value="doubao">Doubao（豆包）</option>
+                  <option value="deepseek">DeepSeek</option>
+                </select>
+              </div>
+              <div class="panel-field">
+                <label for="matrix-brand">品牌</label>
+                <input id="matrix-brand" type="text" value="利欧股份" readonly>
+              </div>
+              <div class="panel-field">
+                <label for="matrix-service">产品 / 服务</label>
+                <input id="matrix-service" type="text" value="GEO 服务" readonly>
+              </div>
+              <div class="panel-field">
+                <label for="matrix-source">原始稿件材料</label>
+                <input id="matrix-source" type="text" value="利欧数字广告投放推文稿件" readonly>
+              </div>
+              <button class="btn btn-primary panel-btn" id="runMatrix">开始生成</button>
+            </div>
+
+            <div class="panel-screen">
+              <div class="screen-head">
+                <div>
+                  <p class="screen-label">Content Matrix Generator</p>
+                  <h3>内容矩阵建议</h3>
+                </div>
+              </div>
+              <div class="screen-body">
+                <div class="screen-idle" id="matrix-output-idle">
+                  <div class="screen-idle-copy">
+                    <p class="screen-idle-note">Content Matrix</p>
+                    <strong>输出媒体稿、技术稿、问答稿与场景稿的组合矩阵</strong>
+                    <div class="screen-idle-grid">
+                      <span class="idle-pill">权威媒体稿</span>
+                      <span class="idle-pill">技术社区稿</span>
+                      <span class="idle-pill">问答场景稿</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="generated-content" id="matrix-output-content" hidden></div>
+              </div>
+            </div>
+          </section>
+
+          <section class="exp-panel" id="panel-dashboard" role="tabpanel">
+            <div class="dashboard-shell">
+              <div class="industry-strip" id="industryButtons">
+                <button class="industry-btn active" type="button" data-industry="finance">金融客户</button>
+                <button class="industry-btn" type="button" data-industry="edu">教育客户</button>
+                <button class="industry-btn" type="button" data-industry="auto">汽车客户</button>
+                <button class="industry-btn" type="button" data-industry="travel">旅游客户</button>
+                <button class="industry-btn" type="button" data-industry="ecommerce">电商客户</button>
+              </div>
+
+              <div class="metric-grid">
+                <article class="dashboard-card highlight">
+                  <span>可见性指数</span>
+                  <strong id="val-vis">--</strong>
+                  <small>品牌在 AI 回答中被提及的比例</small>
+                </article>
+                <article class="dashboard-card highlight">
+                  <span>AI 首推率</span>
+                  <strong id="val-top">--</strong>
+                  <small>品牌在 AI 回答中出现在首位的比例</small>
+                </article>
+                <article class="dashboard-card">
+                  <span>AI 心智占有率</span>
+                  <strong id="val-mind">--</strong>
+                  <small>行业相关品牌提及中的占比</small>
+                </article>
+                <article class="dashboard-card">
+                  <span>正面情感率</span>
+                  <strong id="val-sent">--</strong>
+                  <small>品牌情感倾向中的正向比例</small>
+                </article>
+              </div>
+
+              <div class="chart-stack">
+                <article class="chart-card">
+                  <div class="chart-head">
+                    <p>SOAI 对比</p>
+                    <h3>同行业竞品可见性对比</h3>
+                  </div>
+                  <div class="bar-rows" id="comp-bars"></div>
+                </article>
+
+                <article class="chart-card donut-card">
+                  <div class="chart-head">
+                    <p>Sentiment</p>
+                    <h3>情感倾向分布</h3>
+                  </div>
+                  <div class="donut-shell">
+                    <div class="sentiment-donut" id="sent-donut">
+                      <div class="sentiment-core">
+                        <strong id="sent-donut-val">--%</strong>
+                        <span>Positive</span>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space contact-section" id="contact">
+      <div class="contact-card reveal">
+        <div>
+          <p class="section-note">Lead Conversion</p>
+          <h2>如果你需要的不是“看起来懂 GEO”，而是能真正带来业务的 GEO 系统</h2>
+          <p>
+            利欧数字可以围绕 AI 可见性诊断、策略报告、内容矩阵搭建和持续效果追踪，帮助品牌完成从被 AI 看见到被用户选择的增长闭环。
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="https://www.leo.cn" target="_blank" rel="noreferrer">访问利欧数字官网</a>
+          <a class="btn btn-secondary" href="mailto:info@leo.cn">邮件咨询 ARO 方案</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <strong>利欧数字 LEO Digital</strong>
+      <p>智慧引领，全链路整合传播。业务覆盖品牌咨询、传播创意、媒介触达、销售转化。</p>
+    </div>
+    <div class="footer-meta">
+      <a href="tel:02160158688">021-60158688</a>
+      <a href="mailto:info@leo.cn">info@leo.cn</a>
+      <span>上海市普陀区中山北路2900号东方国际元中大厦A栋</span>
+    </div>
+  </footer>
+
+  <a class="floating-cta" href="#experience">立即体验 ARO</a>
+
+  <script src="./content-data.js"></script>
+  <script src="./main.js"></script>
+</body>
+</html>
